@@ -25,26 +25,41 @@ knowledge-base/
 
 | 领域 | 路径 | 状态 |
 |------|------|------|
+| macOS 使用 | `wiki/macos-shortcuts-guide.md` | ✅ 已收录 |
 | 无线通信 | `concepts/wireless-communication.md` | 🚧 待创建 |
 | AI/机器学习 | `concepts/ai-ml.md` | 🚧 待创建 |
 | 投资研究 | `concepts/investment.md` | 🚧 待创建 |
 | 香港生活 | `concepts/hong-kong.md` | 🚧 待创建 |
 | 职业发展 | `concepts/career.md` | 🚧 待创建 |
 
+### 概念词条
+
+| 词条 | 路径 | 关联 |
+|------|------|------|
+| macOS 快捷键 | `concepts/macos-shortcuts.md` | [[macOS]], [[效率工具]] |
+| macOS | `concepts/macos.md` | [[macOS 快捷键]], [[效率工具]] |
+| 效率工具 | `concepts/效率工具.md` | [[macOS]], [[macOS 快捷键]] |
+
+### Wiki 文章
+
+| 文章 | 路径 | 来源 |
+|------|------|------|
+| macOS 快捷键完全指南 | `wiki/macos-shortcuts-guide.md` | itcharge/Mac-Tips |
+
 ### 最近更新
 
-- *暂无* — 等待第一次编译
+- **2026-06-01** — 收录 macOS 快捷键指南（原始资料 + 3 个概念词条 + 1 篇 wiki）
 
 ---
 
-## 🚀 使用流程
+## 📊 统计
 
-### 1. 收集素材
-- 用 Obsidian Web Clipper 剪藏网页到 `raw/`
-- 复制粘贴聊天记录、PDF、论文到 `raw/`
-- 拍照/截图存到 `images/`
-
-### 2. LLM 编译
+| 指标 | 数值 |
+|------|------|
+| 原始资料 | 1 篇 |
+| 概念词条 | 3 个 |
+| wiki 页面 | 1 页 |
+| 总字数 | ~5,000 字 |
 ```
 "请编译 raw/xxx.md：
 1. 总结关键内容
